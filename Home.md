@@ -9,7 +9,8 @@
 - [Yahoo! JAPAN トップページを Atomic Design と React・Redux・TypeScript で作り変えたお話](https://techblog.yahoo.co.jp/entry/20191203785540/)
 - [デザインシステムを作る前にデザインのシステムを理解しよう](https://yasuhisa.com/could/article/system-of-design/)
 - [UIデザイナーが知っておきたい海外の優れたデザインシステム17選](https://baigie.me/officialblog/2019/12/24/17-design-system/)
-- [デザインシステム勉強会を開催しました]()
+- [デザインシステム勉強会を開催しました](https://digital-gov.note.jp/n/n78f6a2f82e48)
+- [Flutterアプリでのデザインマネジメント](https://www.m3tech.blog/entry/2021/09/14/105603)
 
 ## Global Articles
 - [Design System Checklist](https://www.designsystemchecklist.com/)
