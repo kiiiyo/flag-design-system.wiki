@@ -15,6 +15,10 @@
 - [Storybook for design](https://medium.com/storybookjs/storybook-for-design-3ff761c579bf)
 - [Design Systems For Figma](https://www.designsystemsforfigma.com/)
 
+## Design System
+
+- [Meet Spectrum, Adobe’s design system](https://spectrum.adobe.com/)
+
 ## Tools
 
 - [zeroheight](https://zeroheight.com/)
