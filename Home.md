@@ -12,6 +12,10 @@
 - [デザインシステム勉強会を開催しました](https://digital-gov.note.jp/n/n78f6a2f82e48)
 - [Flutterアプリでのデザインマネジメント](https://www.m3tech.blog/entry/2021/09/14/105603)
 
+### UX Design
+
+- [書評「はじめてのUXリサーチ」](https://note.com/yyyvivivi/n/n41d6d4e61b5d?magazine_key=m07d298c702cc)
+
 ## Global Articles
 - [Design System Checklist](https://www.designsystemchecklist.com/)
 - [Global Design Survey 2019 | Dribbble](https://dribbble.com/global-design-survey-2019)
