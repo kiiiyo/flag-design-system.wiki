@@ -17,6 +17,7 @@
 
 - [書評「はじめてのUXリサーチ」](https://note.com/yyyvivivi/n/n41d6d4e61b5d?magazine_key=m07d298c702cc)
 - [UX-mov | アプリのUIが動画で見れるギャラリーサイト](https://ux-mov.com/)
+- [人間中心設計 - JIS Z 8530:2021](https://u-site.jp/lecture/jis-z-8530-2021)
 
 ## Global Articles
 - [Design System Checklist](https://www.designsystemchecklist.com/)
