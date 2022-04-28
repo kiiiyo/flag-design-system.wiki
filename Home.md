@@ -16,12 +16,16 @@
 ### UX Design
 
 - [書評「はじめてのUXリサーチ」](https://note.com/yyyvivivi/n/n41d6d4e61b5d?magazine_key=m07d298c702cc)
+- [UX-mov | アプリのUIが動画で見れるギャラリーサイト](https://ux-mov.com/)
 
 ## Global Articles
 - [Design System Checklist](https://www.designsystemchecklist.com/)
 - [Global Design Survey 2019 | Dribbble](https://dribbble.com/global-design-survey-2019)
 - [Storybook for design](https://medium.com/storybookjs/storybook-for-design-3ff761c579bf)
 - [Design Systems For Figma](https://www.designsystemsforfigma.com/)
+- [Designer’s four roles in agile development](https://uxdesign.cc/designers-four-roles-in-agile-b782cbf97c1e)
+  - アジャイル開発におけるデザイナーの役割ばなし
+  - 0スプリントの大切さ。
 
 ## Design System
 
