@@ -18,6 +18,7 @@
 ## Design System
 
 - [Meet Spectrum, Adobe’s design system](https://spectrum.adobe.com/)
+- [Tes Styleguide](https://www.tes.com/styleguide/)
 
 ## Tools
 
