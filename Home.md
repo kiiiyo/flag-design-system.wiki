@@ -11,6 +11,7 @@
 - [UIデザイナーが知っておきたい海外の優れたデザインシステム17選](https://baigie.me/officialblog/2019/12/24/17-design-system/)
 - [デザインシステム勉強会を開催しました](https://digital-gov.note.jp/n/n78f6a2f82e48)
 - [Flutterアプリでのデザインマネジメント](https://www.m3tech.blog/entry/2021/09/14/105603)
+- [「デザインプログラムマネージャー」は、日本のデザイン文化を変える新たな役割になる](https://note.com/ic_root/n/nb9ba760b9b60)
 
 ### UX Design
 
