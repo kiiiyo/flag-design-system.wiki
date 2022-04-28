@@ -5,5 +5,9 @@
 
 ## Reference
 
+## JP Articles
 - [Yahoo! JAPAN トップページを Atomic Design と React・Redux・TypeScript で作り変えたお話](https://techblog.yahoo.co.jp/entry/20191203785540/)
+- [UIデザイナーが知っておきたい海外の優れたデザインシステム17選](https://baigie.me/officialblog/2019/12/24/17-design-system/)
+
+## Global Articles
 - [Design System Checklist](https://www.designsystemchecklist.com/)
