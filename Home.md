@@ -16,4 +16,6 @@
 ## Tools
 
 - [zeroheight](https://zeroheight.com/)
-    - デザインシステムのためのコラボレーションスタイルガイドジェネレーター
+  - デザインシステムのためのコラボレーションスタイルガイドジェネレーター
+- [Design Token](https://github.com/UX-and-I/storybook-design-token)
+  - タイポグラフィー、カラー、スペーシング、アニメーションなどの変数を表すスタイリング定数を管理できる
